@@ -1,0 +1,178 @@
+{
+  "doc_id": "chain_0002_02_mutation",
+  "chain_id": "chain_0002",
+  "split": "dev",
+  "doc_type": "mutation",
+  "script": "pa",
+  "degradation_level": "clean",
+  "state": "ਹਰਿਆਣਾ (ਨਮੂਨਾ)",
+  "district": "ਚੰਡੀਗੜ੍ਹ-ਮਾਕ",
+  "tehsil": "ਨਿਰਮਲਗੜ੍ਹ",
+  "village": "ਰਾਮਪੁਰਾ ਕਲਾਂ",
+  "khewat_no": "19",
+  "khasra_no": "68/5",
+  "total_area": 23.09,
+  "area_unit": "bigha",
+  "area_sqm": 58401.1967,
+  "acquisition_date": "2016-10-26",
+  "issue_date": "2018-06-04",
+  "mutation_no": "M-5905",
+  "mutation_date": "2018-06-04",
+  "deed_no": null,
+  "deed_date": null,
+  "seller": null,
+  "buyer": null,
+  "previous_owner": "Harpreet Verma",
+  "owners": [
+    {
+      "name_raw": "ਹਰਪ੍ਰੀਤ ਗਿੱਲ",
+      "name_en": "Harpreet Gill",
+      "father_or_spouse": "ਪ੍ਰਕਾਸ਼ ਗਿੱਲ",
+      "share_num": 1,
+      "share_den": 4
+    },
+    {
+      "name_raw": "ਆਰਵ ਗਿੱਲ",
+      "name_en": "Aarav Gill",
+      "father_or_spouse": "ਬਲਵਿੰਦਰ ਗਿੱਲ",
+      "share_num": 1,
+      "share_den": 4
+    },
+    {
+      "name_raw": "ਸਿਮਰਨ ਪਟੇਲ",
+      "name_en": "Simran Patel",
+      "father_or_spouse": "ਆਰਵ ਪਟੇਲ",
+      "share_num": 1,
+      "share_den": 4
+    },
+    {
+      "name_raw": "ਆਰਵ ਢਿੱਲੋਂ",
+      "name_en": "Aarav Dhillon",
+      "father_or_spouse": "ਮੀਰਾ ਢਿੱਲੋਂ",
+      "share_num": 1,
+      "share_den": 4
+    }
+  ],
+  "khasra_parcels": [
+    {
+      "khasra_no": "68/5",
+      "area": 15.94,
+      "remark": "ਸਿੰਚਿਤ"
+    },
+    {
+      "khasra_no": "18/8",
+      "area": 2.56,
+      "remark": "ਸਿੰਚਿਤ"
+    },
+    {
+      "khasra_no": "41/15",
+      "area": 4.59,
+      "remark": "ਸਿੰਚਿਤ"
+    }
+  ],
+  "conflicting_claims": [],
+  "bboxes": {
+    "state": {
+      "x1": 0.074,
+      "y1": 0.2289,
+      "x2": 0.2776,
+      "y2": 0.278
+    },
+    "district": {
+      "x1": 0.2901,
+      "y1": 0.2289,
+      "x2": 0.4938,
+      "y2": 0.278
+    },
+    "tehsil": {
+      "x1": 0.5062,
+      "y1": 0.2289,
+      "x2": 0.7099,
+      "y2": 0.278
+    },
+    "village": {
+      "x1": 0.7224,
+      "y1": 0.2289,
+      "x2": 0.926,
+      "y2": 0.278
+    },
+    "mutation_no": {
+      "x1": 0.074,
+      "y1": 0.2898,
+      "x2": 0.2776,
+      "y2": 0.3389
+    },
+    "mutation_date": {
+      "x1": 0.2901,
+      "y1": 0.2898,
+      "x2": 0.4938,
+      "y2": 0.3389
+    },
+    "khewat_no": {
+      "x1": 0.5062,
+      "y1": 0.2898,
+      "x2": 0.7099,
+      "y2": 0.3389
+    },
+    "khasra_no": {
+      "x1": 0.7224,
+      "y1": 0.2898,
+      "x2": 0.926,
+      "y2": 0.3389
+    },
+    "owner_name_0": {
+      "x1": 0.2324,
+      "y1": 0.4162,
+      "x2": 0.5544,
+      "y2": 0.4631
+    },
+    "share_0": {
+      "x1": 0.5544,
+      "y1": 0.4162,
+      "x2": 0.6324,
+      "y2": 0.4631
+    },
+    "total_area": {
+      "x1": 0.6324,
+      "y1": 0.5569,
+      "x2": 0.7814,
+      "y2": 0.6039
+    },
+    "owner_name_1": {
+      "x1": 0.2324,
+      "y1": 0.4631,
+      "x2": 0.5544,
+      "y2": 0.51
+    },
+    "share_1": {
+      "x1": 0.5544,
+      "y1": 0.4631,
+      "x2": 0.6324,
+      "y2": 0.51
+    },
+    "owner_name_2": {
+      "x1": 0.2324,
+      "y1": 0.51,
+      "x2": 0.5544,
+      "y2": 0.5569
+    },
+    "share_2": {
+      "x1": 0.5544,
+      "y1": 0.51,
+      "x2": 0.6324,
+      "y2": 0.5569
+    },
+    "owner_name_3": {
+      "x1": 0.2324,
+      "y1": 0.5569,
+      "x2": 0.5544,
+      "y2": 0.6039
+    },
+    "share_3": {
+      "x1": 0.5544,
+      "y1": 0.5569,
+      "x2": 0.6324,
+      "y2": 0.6039
+    }
+  }
+}

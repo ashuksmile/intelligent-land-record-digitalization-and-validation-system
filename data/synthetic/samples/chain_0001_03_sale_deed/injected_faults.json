@@ -1,0 +1,15 @@
+[
+  {
+    "fault_type": "duplicate_claim",
+    "rule_id": "R06",
+    "severity": "high",
+    "field": "khasra_no",
+    "description": "Conflicting overlapping owner claim recorded on the same khasra.",
+    "expected_value": "single_consistent_owner_set",
+    "injected_value": {
+      "khasra_no": "1/13/4",
+      "conflicting_owner": "Kavita Sandhu",
+      "claimed_share": "1/1"
+    }
+  }
+]

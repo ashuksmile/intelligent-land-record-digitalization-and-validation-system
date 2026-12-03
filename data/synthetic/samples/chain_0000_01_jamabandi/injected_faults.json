@@ -1,0 +1,11 @@
+[
+  {
+    "fault_type": "date_order_violation",
+    "rule_id": "R07",
+    "severity": "medium",
+    "field": "acquisition_date",
+    "description": "Acquisition date is set in the future.",
+    "expected_value": "2015-02-02",
+    "injected_value": "2029-07-06"
+  }
+]

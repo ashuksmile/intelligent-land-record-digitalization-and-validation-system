@@ -1,0 +1,18 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: land-record-api
+spec:
+  template:
+    spec:
+      containers:
+        - image: REGION-docker.pkg.dev/PROJECT_ID/land-record/backend:TAG
+          ports:
+            - containerPort: 8000
+          env:
+            - name: APP_ENV
+              value: production
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 8000

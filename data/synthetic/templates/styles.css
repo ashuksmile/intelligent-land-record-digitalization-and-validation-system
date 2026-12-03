@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 28px 34px;
+  background: #fbf8ef;
+  color: #1c1917;
+  font-family: "Noto Sans", "Noto Sans Devanagari", "Noto Sans Gurmukhi", "Nirmala UI", "Mangal", "Raavi", Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  width: 960px;
+}
+
+.doc-frame {
+  border: 2px solid #44403c;
+  padding: 20px 24px;
+  background: #fffdf7;
+  position: relative;
+}
+
+.doc-header {
+  text-align: center;
+  border-bottom: 2px double #44403c;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+
+.doc-header .banner {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #57534e;
+}
+
+.doc-header h1 {
+  margin: 4px 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.doc-header .subtitle {
+  font-size: 12px;
+  color: #44403c;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px 12px;
+  margin-bottom: 14px;
+  padding: 8px 10px;
+  border: 1px solid #a8a29e;
+  background: #f5f2e8;
+}
+
+.meta-item .label {
+  font-size: 10px;
+  color: #57534e;
+  text-transform: uppercase;
+}
+
+.meta-item .value {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+table.record-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+}
+
+table.record-table th,
+table.record-table td {
+  border: 1px solid #57534e;
+  padding: 6px 8px;
+  vertical-align: top;
+  text-align: left;
+}
+
+table.record-table th {
+  background: #e7e2d3;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.handwritten {
+  font-family: "Segoe Print", "Ink Free", "Comic Sans MS", cursive, sans-serif;
+  color: #1e3a8a;
+  font-size: 13px;
+}
+
+.overwritten-box {
+  position: relative;
+  display: inline-block;
+  padding: 0 3px;
+}
+
+.overwritten-old {
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  color: #78716c;
+  margin-right: 4px;
+}
+
+.overwritten-new {
+  font-family: "Segoe Print", "Comic Sans MS", cursive, sans-serif;
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 18px;
+  padding-top: 10px;
+  border-top: 1px dashed #78716c;
+}
+
+.seal-box {
+  border: 2px solid #991b1b;
+  color: #991b1b;
+  border-radius: 50%;
+  width: 112px;
+  height: 112px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 700;
+  transform: rotate(-8deg);
+  opacity: 0.78;
+}
+
+.signature-block {
+  text-align: right;
+  font-size: 11px;
+}
+
+.synthetic-watermark {
+  margin-top: 8px;
+  font-size: 10px;
+  color: #78716c;
+  text-align: center;
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "fault_type": "name_mismatch",
+    "rule_id": "R09",
+    "severity": "medium",
+    "field": "owners[0].name_raw",
+    "description": "Owner name inconsistent across linked records.",
+    "expected_value": "Gurdev Patel",
+    "injected_value": "Altered-15 Patel"
+  }
+]

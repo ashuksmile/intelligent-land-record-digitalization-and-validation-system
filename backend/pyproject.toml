@@ -1,0 +1,84 @@
+[build-system]
+requires = ["setuptools==75.8.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "land-record-backend"
+version = "0.1.0"
+description = "Backend API, LangGraph orchestrator, and validation tools for land record digitization."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.115.6",
+    "uvicorn[standard]==0.34.0",
+    "pydantic==2.14.4",
+    "pydantic-settings==2.16.4",
+    "sqlalchemy==2.0.36",
+    "psycopg[binary]==3.2.3",
+    "alembic==1.14.0",
+    "celery==5.4.0",
+    "redis==5.2.1",
+    "pyyaml==6.0.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.3.4",
+    "pytest-asyncio==0.25.0",
+    "httpx==0.28.1",
+    "ruff==0.8.4",
+    "mypy==1.14.1",
+    "types-pyyaml==6.0.12.20241230",
+    "types-redis==4.6.0.20241004",
+]
+synthetic = [
+    "playwright==1.49.1",
+    "pillow==11.0.0",
+    "opencv-python-headless==4.10.0.84",
+    "numpy==2.2.1",
+    "jinja2==3.1.6",
+    "faker==33.1.0",
+]
+agents = [
+    "litellm==1.112.1",
+    "langgraph==0.6.11",
+    "jiwer==3.1.0",
+    "rapidfuzz==3.14.7",
+    "pymupdf==1.28.2",
+    "rapidocr-onnxruntime==1.4.4",
+    "onnxruntime==1.32.0",
+    "indic-transliteration==2.3.105",
+    "mcp==1.30.0",
+    "pyjwt==2.15.1",
+    "python-multipart==0.0.34",
+    "matplotlib==3.11.2",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+exclude = [".venv", ".venv*", "alembic/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["B008"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "data"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+ignore_missing_imports = true
+explicit_package_bases = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", ".."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

@@ -1,0 +1,161 @@
+{
+  "doc_id": "chain_0001_01_jamabandi",
+  "chain_id": "chain_0001",
+  "split": "test",
+  "doc_type": "jamabandi",
+  "script": "hi",
+  "degradation_level": "medium",
+  "state": "पंजाब (नमूना)",
+  "district": "किशनगढ़",
+  "tehsil": "निर्मलगढ़",
+  "village": "फतेहपुर मॉक",
+  "khewat_no": "502/7",
+  "khasra_no": "1/13/4",
+  "total_area": 3.89,
+  "area_unit": "marla",
+  "area_sqm": 98.3892,
+  "acquisition_date": "2018-12-24",
+  "issue_date": "2018-12-24",
+  "mutation_no": null,
+  "mutation_date": null,
+  "deed_no": null,
+  "deed_date": null,
+  "seller": null,
+  "buyer": null,
+  "previous_owner": null,
+  "owners": [
+    {
+      "name_raw": "Altered-15 Patel",
+      "name_en": "Gurdev Patel",
+      "father_or_spouse": "गुरुदेव पटेल",
+      "share_num": 1,
+      "share_den": 3
+    },
+    {
+      "name_raw": "विक्रम चौहान",
+      "name_en": "Vikram Chauhan",
+      "father_or_spouse": "सुखबीर चौहान",
+      "share_num": 1,
+      "share_den": 3
+    },
+    {
+      "name_raw": "मीरा शर्मा",
+      "name_en": "Meera Sharma",
+      "father_or_spouse": "सुखबीर शर्मा",
+      "share_num": 1,
+      "share_den": 3
+    }
+  ],
+  "khasra_parcels": [
+    {
+      "khasra_no": "1/13/4",
+      "area": 3.89,
+      "remark": "सिंचित"
+    }
+  ],
+  "conflicting_claims": [],
+  "bboxes": {
+    "state": {
+      "x1": 0.074,
+      "y1": 0.2624,
+      "x2": 0.2776,
+      "y2": 0.3187
+    },
+    "district": {
+      "x1": 0.2901,
+      "y1": 0.2624,
+      "x2": 0.4938,
+      "y2": 0.3187
+    },
+    "tehsil": {
+      "x1": 0.5062,
+      "y1": 0.2624,
+      "x2": 0.7099,
+      "y2": 0.3187
+    },
+    "village": {
+      "x1": 0.7224,
+      "y1": 0.2624,
+      "x2": 0.926,
+      "y2": 0.3187
+    },
+    "khewat_no": {
+      "x1": 0.074,
+      "y1": 0.3322,
+      "x2": 0.2776,
+      "y2": 0.3886
+    },
+    "khasra_no": {
+      "x1": 0.2901,
+      "y1": 0.3322,
+      "x2": 0.4938,
+      "y2": 0.3886
+    },
+    "total_area": {
+      "x1": 0.5062,
+      "y1": 0.3322,
+      "x2": 0.7099,
+      "y2": 0.3886
+    },
+    "acquisition_date": {
+      "x1": 0.7224,
+      "y1": 0.3322,
+      "x2": 0.926,
+      "y2": 0.3886
+    },
+    "owner_name_0": {
+      "x1": 0.1106,
+      "y1": 0.4771,
+      "x2": 0.3265,
+      "y2": 0.5309
+    },
+    "father_or_spouse_0": {
+      "x1": 0.3265,
+      "y1": 0.4771,
+      "x2": 0.5343,
+      "y2": 0.5309
+    },
+    "share_0": {
+      "x1": 0.5343,
+      "y1": 0.4771,
+      "x2": 0.6228,
+      "y2": 0.5309
+    },
+    "owner_name_1": {
+      "x1": 0.1106,
+      "y1": 0.5309,
+      "x2": 0.3265,
+      "y2": 0.5847
+    },
+    "father_or_spouse_1": {
+      "x1": 0.3265,
+      "y1": 0.5309,
+      "x2": 0.5343,
+      "y2": 0.5847
+    },
+    "share_1": {
+      "x1": 0.5343,
+      "y1": 0.5309,
+      "x2": 0.6228,
+      "y2": 0.5847
+    },
+    "owner_name_2": {
+      "x1": 0.1106,
+      "y1": 0.5847,
+      "x2": 0.3265,
+      "y2": 0.6385
+    },
+    "father_or_spouse_2": {
+      "x1": 0.3265,
+      "y1": 0.5847,
+      "x2": 0.5343,
+      "y2": 0.6385
+    },
+    "share_2": {
+      "x1": 0.5343,
+      "y1": 0.5847,
+      "x2": 0.6228,
+      "y2": 0.6385
+    }
+  }
+}

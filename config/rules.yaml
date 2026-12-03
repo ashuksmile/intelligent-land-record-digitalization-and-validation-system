@@ -1,0 +1,66 @@
+# Deterministic validation rule registry (R01-R10)
+version: "1.0.0"
+
+defaults:
+  area_tolerance_ratio: 0.02
+  fuzzy_name_threshold: 85.0
+
+rules:
+  R01:
+    name: owner_shares_sum_to_one
+    severity: high
+    enabled: true
+    description: Owner shares must sum to exactly 1 using exact rational arithmetic.
+  R02:
+    name: khasra_area_sum_matches_total
+    severity: high
+    enabled: true
+    tolerance_ratio: 0.02
+    description: Sum of individual khasra areas must equal declared total area within tolerance.
+  R03:
+    name: regional_identifier_format
+    severity: medium
+    enabled: true
+    patterns:
+      khasra_no: "^[0-9]{1,4}(/[0-9]{1,4})?(/[0-9]{1,4})?$"
+      khewat_no: "^[0-9]{1,5}(/[0-9]{1,4})?$"
+    description: Khasra and khewat numbers must match configured regional patterns.
+  R04:
+    name: mutation_after_acquisition
+    severity: high
+    enabled: true
+    description: Mutation date must be on or after the prior acquisition date.
+  R05:
+    name: seller_matches_owner_of_record
+    severity: high
+    enabled: true
+    fuzzy_threshold: 85.0
+    description: Seller in sale deed must match current owner of record.
+  R06:
+    name: no_overlapping_conflicting_owners
+    severity: high
+    enabled: true
+    description: No parcel may be simultaneously claimed by conflicting owners.
+  R07:
+    name: valid_non_future_dates
+    severity: medium
+    enabled: true
+    description: Document dates must be valid calendar dates and not in the future.
+  R08:
+    name: area_plausibility_check
+    severity: low
+    enabled: true
+    min_sqm: 1.0
+    max_sqm: 5000000.0
+    description: Declared parcel area must fall within plausible bounds.
+  R09:
+    name: cross_document_name_consistency
+    severity: medium
+    enabled: true
+    fuzzy_threshold: 82.0
+    description: Transliterated owner names must remain consistent across linked records.
+  R10:
+    name: legal_compliance_rag_check
+    severity: medium
+    enabled: true
+    description: Legal transfer and mutation compliance verified with retrieved RAG citation.

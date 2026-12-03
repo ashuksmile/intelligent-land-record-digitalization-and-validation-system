@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="{{ lang_code }}">
+<head>
+  <meta charset="utf-8" />
+  <style>{{ styles_css }}</style>
+</head>
+<body>
+  <div class="doc-frame" data-doc-id="{{ doc_id }}">
+    <div class="doc-header">
+      <div class="banner">{{ labels.synthetic_banner }}</div>
+      <h1>{{ labels.title_jamabandi }}</h1>
+      <div class="subtitle">{{ labels.jamabandi_subtitle }} — {{ doc.record_year }}</div>
+    </div>
+
+    <div class="meta-grid">
+      <div class="meta-item" data-field="state">
+        <div class="label">{{ labels.state }}</div>
+        <div class="value">{{ doc.state }}</div>
+      </div>
+      <div class="meta-item" data-field="district">
+        <div class="label">{{ labels.district }}</div>
+        <div class="value">{{ doc.district }}</div>
+      </div>
+      <div class="meta-item" data-field="tehsil">
+        <div class="label">{{ labels.tehsil }}</div>
+        <div class="value">{{ doc.tehsil }}</div>
+      </div>
+      <div class="meta-item" data-field="village">
+        <div class="label">{{ labels.village }}</div>
+        <div class="value">{{ doc.village }}</div>
+      </div>
+      <div class="meta-item" data-field="khewat_no">
+        <div class="label">{{ labels.khewat_no }}</div>
+        <div class="value">{{ doc.khewat_no }}</div>
+      </div>
+      <div class="meta-item" data-field="khasra_no">
+        <div class="label">{{ labels.khasra_no }}</div>
+        <div class="value">{{ doc.khasra_no }}</div>
+      </div>
+      <div class="meta-item" data-field="total_area">
+        <div class="label">{{ labels.total_area }}</div>
+        <div class="value">
+          {% if overwrite_field == "total_area" %}
+            <span class="overwritten-box">
+              <span class="overwritten-old">{{ overwrite_old_value }}</span>
+              <span class="overwritten-new">{{ doc.total_area }}</span>
+            </span> {{ doc.area_unit_label }}
+          {% else %}
+            {{ doc.total_area }} {{ doc.area_unit_label }}
+          {% endif %}
+        </div>
+      </div>
+      <div class="meta-item" data-field="acquisition_date">
+        <div class="label">{{ labels.acquisition_date }}</div>
+        <div class="value">{{ doc.acquisition_date }}</div>
+      </div>
+    </div>
+
+    <table class="record-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>{{ labels.owner_name }}</th>
+          <th>{{ labels.father_or_spouse }}</th>
+          <th>{{ labels.share }}</th>
+          <th>{{ labels.khasra_no }}</th>
+          <th>{{ labels.parcel_area }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for owner in doc.owners %}
+        <tr>
+          <td>{{ loop.index }}</td>
+          <td data-field="owner_name_{{ loop.index0 }}">{{ owner.name_display }}</td>
+          <td data-field="father_or_spouse_{{ loop.index0 }}">{{ owner.father_or_spouse }}</td>
+          <td data-field="share_{{ loop.index0 }}">
+            {% if overwrite_field == "share_0" and loop.index0 == 0 %}
+              <span class="overwritten-box">
+                <span class="overwritten-old">{{ overwrite_old_value }}</span>
+                <span class="overwritten-new">{{ owner.share_num }}/{{ owner.share_den }}</span>
+              </span>
+            {% else %}
+              {{ owner.share_num }}/{{ owner.share_den }}
+            {% endif %}
+          </td>
+          <td>{{ doc.khasra_parcels[loop.index0 % (doc.khasra_parcels|length)].khasra_no }}</td>
+          <td>{{ doc.khasra_parcels[loop.index0 % (doc.khasra_parcels|length)].area }} {{ doc.area_unit_label }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+
+    {% if doc.khasra_parcels|length > 1 %}
+    <table class="record-table">
+      <thead>
+        <tr>
+          <th>{{ labels.khasra_no }}</th>
+          <th>{{ labels.parcel_area }} ({{ doc.area_unit_label }})</th>
+          <th>{{ labels.remarks }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for parcel in doc.khasra_parcels %}
+        <tr>
+          <td>{{ parcel.khasra_no }}</td>
+          <td>{{ parcel.area }}</td>
+          <td class="handwritten">{{ parcel.remark }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% endif %}
+
+    <div class="footer-row">
+      <div class="seal-box">
+        <span>{{ labels.seal_office }}</span>
+        <span>{{ doc.tehsil }}</span>
+        <span>SYNTHETIC</span>
+      </div>
+      <div class="signature-block">
+        <div class="handwritten">{{ labels.patwari_sign }}: {{ doc.officer_name }}</div>
+        <div>{{ labels.issue_date }}: {{ doc.issue_date }}</div>
+      </div>
+    </div>
+    <div class="synthetic-watermark">{{ labels.synthetic_watermark }} | Chain: {{ doc.chain_id }} | Doc: {{ doc_id }}</div>
+  </div>
+</body>
+</html>

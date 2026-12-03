@@ -1,0 +1,146 @@
+{
+  "doc_id": "chain_0000_03_sale_deed",
+  "chain_id": "chain_0000",
+  "split": "dev",
+  "doc_type": "sale_deed",
+  "script": "en",
+  "degradation_level": "heavy",
+  "state": "Punjab (Sample)",
+  "district": "Kishangarh",
+  "tehsil": "Amritnagar",
+  "village": "Dhanpur",
+  "khewat_no": "418",
+  "khasra_no": "64/8/1",
+  "total_area": 32.35,
+  "area_unit": "kanal",
+  "area_sqm": 14922.7831,
+  "acquisition_date": "2016-02-20",
+  "issue_date": "2016-07-01",
+  "mutation_no": null,
+  "mutation_date": null,
+  "deed_no": "SD-41195",
+  "deed_date": "2016-07-01",
+  "seller": "Sukhbir Verma",
+  "buyer": "Nandini Bains",
+  "previous_owner": null,
+  "owners": [
+    {
+      "name_raw": "Nandini Bains",
+      "name_en": "Nandini Bains",
+      "father_or_spouse": "Vikram Bains",
+      "share_num": 1,
+      "share_den": 3
+    },
+    {
+      "name_raw": "Harpreet Sandhu",
+      "name_en": "Harpreet Sandhu",
+      "father_or_spouse": "Gurdev Sandhu",
+      "share_num": 2,
+      "share_den": 3
+    }
+  ],
+  "khasra_parcels": [
+    {
+      "khasra_no": "64/8/1",
+      "area": 6.91,
+      "remark": "Irrigated"
+    },
+    {
+      "khasra_no": "151/18/2",
+      "area": 14.54,
+      "remark": "Irrigated"
+    },
+    {
+      "khasra_no": "2/3",
+      "area": 8.05,
+      "remark": "Irrigated"
+    }
+  ],
+  "conflicting_claims": [],
+  "bboxes": {
+    "state": {
+      "x1": 0.074,
+      "y1": 0.2443,
+      "x2": 0.2776,
+      "y2": 0.2967
+    },
+    "district": {
+      "x1": 0.2901,
+      "y1": 0.2443,
+      "x2": 0.4938,
+      "y2": 0.2967
+    },
+    "tehsil": {
+      "x1": 0.5062,
+      "y1": 0.2443,
+      "x2": 0.7099,
+      "y2": 0.2967
+    },
+    "village": {
+      "x1": 0.7224,
+      "y1": 0.2443,
+      "x2": 0.926,
+      "y2": 0.2967
+    },
+    "deed_no": {
+      "x1": 0.074,
+      "y1": 0.3093,
+      "x2": 0.2776,
+      "y2": 0.3617
+    },
+    "deed_date": {
+      "x1": 0.2901,
+      "y1": 0.3093,
+      "x2": 0.4938,
+      "y2": 0.3617
+    },
+    "khewat_no": {
+      "x1": 0.5062,
+      "y1": 0.3093,
+      "x2": 0.7099,
+      "y2": 0.3617
+    },
+    "khasra_no": {
+      "x1": 0.7224,
+      "y1": 0.3093,
+      "x2": 0.926,
+      "y2": 0.3617
+    },
+    "seller": {
+      "x1": 0.063,
+      "y1": 0.4442,
+      "x2": 0.2873,
+      "y2": 0.4942
+    },
+    "buyer": {
+      "x1": 0.2873,
+      "y1": 0.4442,
+      "x2": 0.5036,
+      "y2": 0.4942
+    },
+    "total_area": {
+      "x1": 0.5036,
+      "y1": 0.4442,
+      "x2": 0.6935,
+      "y2": 0.4942
+    },
+    "share_0": {
+      "x1": 0.6935,
+      "y1": 0.4442,
+      "x2": 0.937,
+      "y2": 0.4942
+    },
+    "owner_name_0": {
+      "x1": 0.1359,
+      "y1": 0.5633,
+      "x2": 0.4946,
+      "y2": 0.6134
+    },
+    "owner_name_1": {
+      "x1": 0.1359,
+      "y1": 0.6134,
+      "x2": 0.4946,
+      "y2": 0.6635
+    }
+  }
+}

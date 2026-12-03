@@ -1,0 +1,35 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+.venv*/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Node / Frontend
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.tsbuildinfo
+
+# Generated synthetic datasets (keep small committed samples/)
+data/synthetic/output/
+data/synthetic/fonts/*.zip
+data/runtime/
+
+# Evaluation outputs & OS artifacts
+evals/results/
+.DS_Store
+Thumbs.db

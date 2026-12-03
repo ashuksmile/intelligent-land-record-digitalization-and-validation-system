@@ -1,0 +1,11 @@
+[
+  {
+    "fault_type": "date_order_violation",
+    "rule_id": "R04",
+    "severity": "high",
+    "field": "mutation_date",
+    "description": "Mutation date precedes acquisition date.",
+    "expected_value": "2016-02-20",
+    "injected_value": "2014-11-26"
+  }
+]

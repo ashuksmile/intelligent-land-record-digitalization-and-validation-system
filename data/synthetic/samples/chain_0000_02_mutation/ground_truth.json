@@ -1,0 +1,159 @@
+{
+  "doc_id": "chain_0000_02_mutation",
+  "chain_id": "chain_0000",
+  "split": "dev",
+  "doc_type": "mutation",
+  "script": "en",
+  "degradation_level": "medium",
+  "state": "Punjab (Sample)",
+  "district": "Kishangarh",
+  "tehsil": "Amritnagar",
+  "village": "Dhanpur",
+  "khewat_no": "418",
+  "khasra_no": "64/8/1",
+  "total_area": 29.5,
+  "area_unit": "kanal",
+  "area_sqm": 14922.7831,
+  "acquisition_date": "2015-02-02",
+  "issue_date": "2016-02-20",
+  "mutation_no": "M-9423",
+  "mutation_date": "2014-11-26",
+  "deed_no": null,
+  "deed_date": null,
+  "seller": null,
+  "buyer": null,
+  "previous_owner": "Kavita Sidhu",
+  "owners": [
+    {
+      "name_raw": "Sukhbir Verma",
+      "name_en": "Sukhbir Verma",
+      "father_or_spouse": "Prakash Verma",
+      "share_num": 1,
+      "share_den": 2
+    },
+    {
+      "name_raw": "Simran Sidhu",
+      "name_en": "Simran Sidhu",
+      "father_or_spouse": "Prakash Sidhu",
+      "share_num": 1,
+      "share_den": 4
+    },
+    {
+      "name_raw": "Aarav Gill",
+      "name_en": "Aarav Gill",
+      "father_or_spouse": "Aarav Gill",
+      "share_num": 1,
+      "share_den": 4
+    }
+  ],
+  "khasra_parcels": [
+    {
+      "khasra_no": "64/8/1",
+      "area": 6.91,
+      "remark": "Irrigated"
+    },
+    {
+      "khasra_no": "151/18/2",
+      "area": 14.54,
+      "remark": "Irrigated"
+    },
+    {
+      "khasra_no": "2/3",
+      "area": 8.05,
+      "remark": "Irrigated"
+    }
+  ],
+  "conflicting_claims": [],
+  "bboxes": {
+    "state": {
+      "x1": 0.074,
+      "y1": 0.2401,
+      "x2": 0.2776,
+      "y2": 0.2917
+    },
+    "district": {
+      "x1": 0.2901,
+      "y1": 0.2401,
+      "x2": 0.4938,
+      "y2": 0.2917
+    },
+    "tehsil": {
+      "x1": 0.5062,
+      "y1": 0.2401,
+      "x2": 0.7099,
+      "y2": 0.2917
+    },
+    "village": {
+      "x1": 0.7224,
+      "y1": 0.2401,
+      "x2": 0.926,
+      "y2": 0.2917
+    },
+    "mutation_no": {
+      "x1": 0.074,
+      "y1": 0.3041,
+      "x2": 0.2776,
+      "y2": 0.3556
+    },
+    "mutation_date": {
+      "x1": 0.2901,
+      "y1": 0.3041,
+      "x2": 0.4938,
+      "y2": 0.3556
+    },
+    "khewat_no": {
+      "x1": 0.5062,
+      "y1": 0.3041,
+      "x2": 0.7099,
+      "y2": 0.3556
+    },
+    "khasra_no": {
+      "x1": 0.7224,
+      "y1": 0.3041,
+      "x2": 0.926,
+      "y2": 0.3556
+    },
+    "owner_name_0": {
+      "x1": 0.228,
+      "y1": 0.4367,
+      "x2": 0.5569,
+      "y2": 0.4859
+    },
+    "share_0": {
+      "x1": 0.5569,
+      "y1": 0.4367,
+      "x2": 0.6357,
+      "y2": 0.4859
+    },
+    "total_area": {
+      "x1": 0.6357,
+      "y1": 0.5351,
+      "x2": 0.7672,
+      "y2": 0.5844
+    },
+    "owner_name_1": {
+      "x1": 0.228,
+      "y1": 0.4859,
+      "x2": 0.5569,
+      "y2": 0.5351
+    },
+    "share_1": {
+      "x1": 0.5569,
+      "y1": 0.4859,
+      "x2": 0.6357,
+      "y2": 0.5351
+    },
+    "owner_name_2": {
+      "x1": 0.228,
+      "y1": 0.5351,
+      "x2": 0.5569,
+      "y2": 0.5844
+    },
+    "share_2": {
+      "x1": 0.5569,
+      "y1": 0.5351,
+      "x2": 0.6357,
+      "y2": 0.5844
+    }
+  }
+}

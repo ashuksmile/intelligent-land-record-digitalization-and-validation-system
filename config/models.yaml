@@ -1,0 +1,37 @@
+# Role-based model configuration (read via environment variables; no hard-coded secrets)
+roles:
+  extractor:
+    provider: gemini
+    model: ${EXTRACTOR_MODEL}
+    temperature: 0.0
+    max_tokens: 4096
+  validator:
+    provider: gemini
+    model: ${VALIDATOR_MODEL}
+    temperature: 0.0
+    max_tokens: 4096
+  critic:
+    provider: anthropic
+    model: ${CRITIC_MODEL}
+    temperature: 0.0
+    max_tokens: 4096
+  router:
+    provider: gemini
+    model: ${ROUTER_MODEL}
+    temperature: 0.0
+    max_tokens: 1024
+  local_vlm:
+    provider: openai_compatible
+    base_url: ${LOCAL_VLM_URL}
+    model: qwen2.5-vl
+    temperature: 0.0
+    max_tokens: 4096
+
+fallbacks:
+  extractor:
+    - local_vlm
+
+routing:
+  auto_accept_threshold: ${AUTO_ACCEPT_THRESHOLD}
+  reject_threshold: ${REJECT_THRESHOLD}
+  max_extraction_retries: 2

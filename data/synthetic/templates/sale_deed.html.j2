@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="{{ lang_code }}">
+<head>
+  <meta charset="utf-8" />
+  <style>{{ styles_css }}</style>
+</head>
+<body>
+  <div class="doc-frame" data-doc-id="{{ doc_id }}">
+    <div class="doc-header">
+      <div class="banner">{{ labels.synthetic_banner }}</div>
+      <h1>{{ labels.title_sale_deed }}</h1>
+      <div class="subtitle">{{ labels.deed_subtitle }} — {{ labels.deed_date }}: {{ doc.deed_date }}</div>
+    </div>
+
+    <div class="meta-grid">
+      <div class="meta-item" data-field="state">
+        <div class="label">{{ labels.state }}</div>
+        <div class="value">{{ doc.state }}</div>
+      </div>
+      <div class="meta-item" data-field="district">
+        <div class="label">{{ labels.district }}</div>
+        <div class="value">{{ doc.district }}</div>
+      </div>
+      <div class="meta-item" data-field="tehsil">
+        <div class="label">{{ labels.tehsil }}</div>
+        <div class="value">{{ doc.tehsil }}</div>
+      </div>
+      <div class="meta-item" data-field="village">
+        <div class="label">{{ labels.village }}</div>
+        <div class="value">{{ doc.village }}</div>
+      </div>
+      <div class="meta-item" data-field="deed_no">
+        <div class="label">{{ labels.deed_no }}</div>
+        <div class="value">{{ doc.deed_no }}</div>
+      </div>
+      <div class="meta-item" data-field="deed_date">
+        <div class="label">{{ labels.deed_date }}</div>
+        <div class="value">{{ doc.deed_date }}</div>
+      </div>
+      <div class="meta-item" data-field="khewat_no">
+        <div class="label">{{ labels.khewat_no }}</div>
+        <div class="value">{{ doc.khewat_no }}</div>
+      </div>
+      <div class="meta-item" data-field="khasra_no">
+        <div class="label">{{ labels.khasra_no }}</div>
+        <div class="value">{{ doc.khasra_no }}</div>
+      </div>
+    </div>
+
+    <table class="record-table">
+      <thead>
+        <tr>
+          <th>{{ labels.seller }}</th>
+          <th>{{ labels.buyer }}</th>
+          <th>{{ labels.total_area }}</th>
+          <th>{{ labels.share_transferred }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-field="seller">{{ doc.seller_display }}</td>
+          <td data-field="buyer">{{ doc.buyer_display }}</td>
+          <td data-field="total_area">
+            {% if overwrite_field == "total_area" %}
+              <span class="overwritten-box">
+                <span class="overwritten-old">{{ overwrite_old_value }}</span>
+                <span class="overwritten-new">{{ doc.total_area }}</span>
+              </span> {{ doc.area_unit_label }}
+            {% else %}
+              {{ doc.total_area }} {{ doc.area_unit_label }}
+            {% endif %}
+          </td>
+          <td data-field="share_0">
+            {% if overwrite_field == "share_0" %}
+              <span class="overwritten-box">
+                <span class="overwritten-old">{{ overwrite_old_value }}</span>
+                <span class="overwritten-new">{{ doc.owners[0].share_num }}/{{ doc.owners[0].share_den }}</span>
+              </span>
+            {% else %}
+              {{ doc.owners[0].share_num }}/{{ doc.owners[0].share_den }}
+            {% endif %}
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="record-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>{{ labels.buyer_share_holders }}</th>
+          <th>{{ labels.father_or_spouse }}</th>
+          <th>{{ labels.share }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for owner in doc.owners %}
+        <tr>
+          <td>{{ loop.index }}</td>
+          <td data-field="owner_name_{{ loop.index0 }}">{{ owner.name_display }}</td>
+          <td>{{ owner.father_or_spouse }}</td>
+          <td>{{ owner.share_num }}/{{ owner.share_den }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+
+    <div class="footer-row">
+      <div class="seal-box">
+        <span>{{ labels.seal_registrar }}</span>
+        <span>{{ doc.district }}</span>
+        <span>SYNTHETIC</span>
+      </div>
+      <div class="signature-block">
+        <div class="handwritten">{{ labels.sub_registrar }}: {{ doc.officer_name }}</div>
+        <div>{{ labels.deed_date }}: {{ doc.deed_date }}</div>
+      </div>
+    </div>
+    <div class="synthetic-watermark">{{ labels.synthetic_watermark }} | Chain: {{ doc.chain_id }} | Doc: {{ doc_id }}</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+# Land area unit conversion table (all factors expressed in square meters)
+version: "1.0.0"
+default_profile: punjab_haryana
+
+standard_units:
+  sqm: 1.0
+  sq_m: 1.0
+  sqft: 0.09290304
+  acre: 4046.8564224
+  hectare: 10000.0
+
+profiles:
+  punjab_haryana:
+    description: Standard Punjab and Haryana revenue measurement (1 Acre = 8 Kanal = 160 Marla)
+    units:
+      kanal: 505.8570528
+      marla: 25.29285264
+      sarsai: 2.81031696
+      bigha: 2529.285264
+      biswa: 126.4642632
+  up_standard:
+    description: Uttar Pradesh standard pakka bigha (1 Pakka Bigha = 20 Biswa = 2529.285 m^2)
+    units:
+      bigha: 2529.285264
+      biswa: 126.4642632
+      biswansi: 6.32321316
