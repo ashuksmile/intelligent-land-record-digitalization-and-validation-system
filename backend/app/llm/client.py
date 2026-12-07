@@ -10,6 +10,8 @@ from typing import Any, TypeVar
 import litellm
 from pydantic import BaseModel, ValidationError
 
+litellm.drop_params = True
+
 from app.llm.config import ModelsConfig, RoleConfig, load_models_config
 
 SchemaT = TypeVar("SchemaT", bound=BaseModel)
@@ -38,6 +40,7 @@ def _default_litellm_transport(role_cfg: RoleConfig, messages: list[dict[str, An
         "messages": messages,
         "temperature": role_cfg.temperature,
         "max_tokens": role_cfg.max_tokens,
+        "response_format": {"type": "json_object"},
     }
     if role_cfg.base_url:
         kwargs["api_base"] = role_cfg.base_url
@@ -93,9 +96,23 @@ class LLMClient:
         candidate_roles = [role, *self.config.fallbacks.get(role, [])]
         last_error: Exception | None = None
 
+        schema_hint = json.dumps(response_model.model_json_schema(), ensure_ascii=False)
+        schema_system = (
+            f"{system_prompt}\n\n"
+            "Return ONLY a valid JSON object matching this exact JSON Schema (use exact field names, "
+            "provide `confidence` in [0.0, 1.0] for every Field, and set `null_reason` when `value` is null):\n"
+            f"{schema_hint}"
+        )
+
         for candidate_role in candidate_roles:
             role_cfg = self.config.roles[candidate_role]
-            messages = self._build_messages(system_prompt, user_prompt, image_path=image_path)
+            # Text-only Groq models reject image_url content blocks; fall back to text prompt.
+            effective_image = (
+                None
+                if role_cfg.provider == "groq" and "vision" not in role_cfg.model and "scout" not in role_cfg.model
+                else image_path
+            )
+            messages = self._build_messages(schema_system, user_prompt, image_path=effective_image)
 
             for _attempt in range(max_retries + 1):
                 try:

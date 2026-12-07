@@ -133,6 +133,7 @@ def process_document_job(
         db.commit()
 
         has_live_keys = bool(os.environ.get("GEMINI_API_KEY"))
+        has_critic_key = bool(os.environ.get("GROQ_API_KEY"))
         client = llm_client or (
             LLMClient() if has_live_keys else _offline_demo_transport(Path(files[0]))
         )
@@ -158,7 +159,9 @@ def process_document_job(
         state = ValidationAgent().run(state)
 
         _record_step("critic", "completed")
-        state = CriticAgent(llm_client=client if has_live_keys else None).run(state)
+        state = CriticAgent(
+            llm_client=client if (llm_client is not None or (has_live_keys and has_critic_key)) else None
+        ).run(state)
 
         issues = state.get("issues", [])
         verdicts = state.get("critic_verdicts", [])

@@ -112,7 +112,10 @@ class ExtractionAgent:
                     )
                 )
 
-        ocr_text = "\n".join(str(tok["text"]) for tok in ocr_tokens)
+        ocr_text = "\n".join(
+            f"[y={tok['bbox']['y1']:.2f},x={tok['bbox']['x1']:.2f}] {tok['text']}"
+            for tok in ocr_tokens
+        )
         doc_type = state.get("doc_type", "jamabandi")
         hint = state.get("extraction_hint") or "None"
 

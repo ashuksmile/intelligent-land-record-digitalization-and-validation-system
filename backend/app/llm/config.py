@@ -57,10 +57,10 @@ def _expand_env_vars(raw: Any, defaults: dict[str, str] | None = None) -> Any:
 
 
 DEFAULT_ENV_FALLBACKS: dict[str, str] = {
-    "EXTRACTOR_MODEL": "gemini/gemini-2.5-flash",
-    "VALIDATOR_MODEL": "gemini/gemini-2.5-pro",
-    "CRITIC_MODEL": "anthropic/claude-sonnet-4-20250514",
-    "ROUTER_MODEL": "gemini/gemini-2.5-flash",
+    "EXTRACTOR_MODEL": "gemini/gemini-3.5-flash-lite",
+    "VALIDATOR_MODEL": "gemini/gemini-3.5-flash-lite",
+    "CRITIC_MODEL": "groq/openai/gpt-oss-120b",
+    "ROUTER_MODEL": "gemini/gemini-3.5-flash-lite",
     "LOCAL_VLM_URL": "http://localhost:11434/v1",
     "AUTO_ACCEPT_THRESHOLD": "0.90",
     "REJECT_THRESHOLD": "0.50",

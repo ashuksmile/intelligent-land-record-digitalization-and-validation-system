@@ -11,7 +11,7 @@ roles:
     temperature: 0.0
     max_tokens: 4096
   critic:
-    provider: anthropic
+    provider: groq
     model: ${CRITIC_MODEL}
     temperature: 0.0
     max_tokens: 4096
@@ -20,16 +20,23 @@ roles:
     model: ${ROUTER_MODEL}
     temperature: 0.0
     max_tokens: 1024
+  groq_fallback:
+    provider: groq
+    model: ${CRITIC_MODEL}
+    temperature: 0.0
+    max_tokens: 4096
   local_vlm:
     provider: openai_compatible
     base_url: ${LOCAL_VLM_URL}
-    model: qwen2.5-vl
+    model: openai/qwen2.5-vl
     temperature: 0.0
     max_tokens: 4096
 
 fallbacks:
   extractor:
-    - local_vlm
+    - groq_fallback
+  router:
+    - groq_fallback
 
 routing:
   auto_accept_threshold: ${AUTO_ACCEPT_THRESHOLD}
